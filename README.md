@@ -10,6 +10,11 @@ A clean, interactive Study Tracker web application built with HTML, CSS, and Jav
 - **Delete Records (`DELETE`):** Permanently remove completed or unwanted entries from the database.
 - **Mode Toggle UI:** Switch smoothly between **ADD**, **UPDATE**, and **DELETE** modes.
 
+## Screen-shots
+<img width="1720" height="779" alt="image" src="https://github.com/user-attachments/assets/c6bbe922-0647-45eb-807e-1ca51b047f5d" />
+
+
+
 ## Tech Stack
 
 - **Frontend:** HTML5, CSS3, Vanilla JavaScript (`async/await` & `fetch()` API)
